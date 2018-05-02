@@ -12,6 +12,9 @@ struct stat {
   off_t     st_size;        /* 파일 사이즈, 바이트 단위 */
   blksize_t st_blksize;     /* 블록 사이즈 */
   blkcnt_t  st_blocks;      /* 디스크 블록 갯수 */
+  time_t st_atime;          /* 마지막 접근 시각 */
+  time_t st_mtime:          /* 마지막 수정 시각 */
+  time_t st_ctime;          /* 마지막 상태 변경 시각 */
 }
 ```
 
