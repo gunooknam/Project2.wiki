@@ -1,8 +1,8 @@
 Welcome to the Project2 wiki!
 # Welcome to the Assignment2 wiki!
 * ## 파일 비교 프로그램 구현
-  + ### linux ubuntu상에서 두 개의 파일을 비교하는 프로그램을 구현한다. 
-  + ### 본 프로그램은 다음과 같은 기능을 포함하며, milestone과 issue를 이용해서 개발을 진행하였다.
+  + ### linux ubuntu상에서 두 개의 파일을 비교하는 프로그램을 구현
+  + ### 본 프로그램은 다음과 같은 기능을 포함하며, milestone과 issue를 확인하면 담당자를 확인할 수 있습니다.
      1. 파일 정보 가져오기 ☞ [filestat()](https://github.com/gunooknam/Project2/wiki/filestat()) 
      2. 파일 시간 받아 오기 ☞ [filetime()](https://github.com/gunooknam/Project2/wiki/filetime()) 
      3. 파일 사이즈 비교 ☞ [sizecmp()](https://github.com/gunooknam/Project2/wiki/sizecmp()) 
